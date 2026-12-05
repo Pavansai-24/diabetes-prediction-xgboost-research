@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use or refer to this research work, please cite the conference paper."
+title: "A Robust XGBoost-Based Framework for Diabetes Prediction Using Interaction Features and Explainable Evaluation"
+type: conference-paper
+authors:
+  - family-names: Kolnati
+    given-names: "Pavan Sai"
+year: 2026
+identifiers:
+  - type: other
+    value: "2040"
+    description: "WCCG 2026 Paper ID"
