@@ -1,52 +1,59 @@
-# A Robust XGBoost-Based Framework for Diabetes Prediction
+# Diabetes Prediction Research — XGBoost and Interaction Features
 
 Research paper presented at the **2026 World Conference on Cognitive Computing and Generative AI (WCCG)**.
 
+## Paper details
+
+**Title:** A Robust XGBoost-Based Framework for Diabetes Prediction Using Interaction Features and Explainable Evaluation  
+**Paper ID:** 2040  
+**Conference:** 2026 World Conference on Cognitive Computing and Generative AI (WCCG)  
+**Presentation:** Presented at the conference; presentation certificate received.
+
 ## Research overview
 
-This work explores an XGBoost-based framework for diabetes prediction, focusing on interaction features and explainable evaluation.
+The manuscript describes a diabetes-classification pipeline using the PIMA Indians Diabetes dataset (768 records; 8 original predictors). The proposed workflow includes:
 
-This repository preserves the research submission materials and supporting result visualizations.
+1. Replacing zero entries treated as clinically invalid in selected measurements with missing values.
+2. Median imputation.
+3. Four engineered interaction variables based on BMI, glucose, and age.
+4. An 80/20 stratified train-test split.
+5. Robust scaling and SMOTE applied to the training data.
+6. Extra Trees-based feature selection.
+7. XGBoost hyperparameter search using RandomizedSearchCV.
+8. Probability-threshold selection and model evaluation.
 
-## Conference details
+The manuscript reports **78.57% test accuracy** and **0.8398 ROC-AUC**, with a reported threshold of **0.55**. It also describes confusion-matrix, ROC, precision-recall, calibration, learning-curve, feature-importance, permutation-importance, and SHAP analyses.
 
-- **Conference:** 2026 World Conference on Cognitive Computing and Generative AI (WCCG)
-- **Paper title:** A Robust XGBoost-Based Framework for Diabetes Prediction Using Interaction Features and Explainable Evaluation
-- **Paper ID:** 2040
-- **Presentation:** Presented at the conference
-- **Recognition:** Conference presentation certificate received
+> These are results reported in the manuscript, not independently reproduced or clinically validated results. The PIMA dataset is a benchmark dataset, and this work should not be used as a medical diagnostic tool.
 
 ## Repository contents
 
-The original submission archive is available as [`2040.zip`](./2040.zip). Its contents were inspected and include:
+The original submission archive is preserved as [2040.zip](./2040.zip). The archive contains:
 
-| Path inside archive | Description |
-| --- | --- |
-| `main.tex` | LaTeX source file |
-| `README.txt` | Notes supplied with the archive |
-| `figures/calibration_curve.png` | Calibration curve figure |
-| `figures/confusion_matrix.png` | Confusion matrix figure |
-| `figures/learning_curve.png` | Learning curve figure |
-| `figures/learning_curve_cv.png` | Cross-validation learning curve figure |
-| `figures/model_accuracy_comparison.png` | Model accuracy comparison figure |
-| `figures/precision_recall_curve.png` | Precision-recall curve figure |
-| `figures/roc_curve.png` | ROC curve figure |
-| `figures/shap_summary.png` | SHAP summary figure |
+- main.tex — IEEE-style LaTeX manuscript source
+- README.txt — accompanying notes
+- figures/calibration_curve.png
+- figures/confusion_matrix.png
+- figures/learning_curve.png
+- figures/learning_curve_cv.png
+- figures/model_accuracy_comparison.png
+- figures/precision_recall_curve.png
+- figures/roc_curve.png
+- figures/shap_summary.png
 
-The archive is kept intact so the submitted package remains available in its original form.
+The ZIP is retained unchanged as the original submission package. The individual files have not yet been extracted into the repository.
 
-## Research context
+## Reproducibility
 
-The paper's stated focus is the use of **XGBoost**, **interaction features**, and **explainable evaluation** for a diabetes-prediction task. The figures listed above are included in the archived submission materials.
+The current repository preserves the submission archive and its figures. The underlying experiment notebook or executable training code, dataset, dependency list, and run instructions are not currently provided as standalone repository files. Therefore, the reported metrics cannot yet be independently reproduced from this repository alone.
 
-This repository documents academic research and is not a medical diagnostic tool or a substitute for professional medical advice.
+See [RESEARCH_REVIEW_NOTES.md](./RESEARCH_REVIEW_NOTES.md) for manuscript consistency and evaluation issues identified during review.
 
 ## Author
 
-**Pavan Sai Kolnati**
-
-- GitHub: [Pavansai-24](https://github.com/Pavansai-24)
+**Pavan Sai Kolnati**  
+GitHub: [Pavansai-24](https://github.com/Pavansai-24)
 
 ---
 
-*For academic and educational reference.*
+*Academic research documentation only. Not intended for diagnosis or treatment decisions.*
