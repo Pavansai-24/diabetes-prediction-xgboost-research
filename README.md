@@ -4,9 +4,9 @@ Research paper presented at the **2026 World Conference on Cognitive Computing a
 
 ## Research overview
 
-This work explores an XGBoost-based framework for diabetes prediction, with a focus on interaction features and explainable evaluation.
+This work explores an XGBoost-based framework for diabetes prediction, focusing on interaction features and explainable evaluation.
 
-The repository is maintained as a record of the research submission and its associated materials.
+This repository preserves the research submission materials and supporting result visualizations.
 
 ## Conference details
 
@@ -18,15 +18,28 @@ The repository is maintained as a record of the research submission and its asso
 
 ## Repository contents
 
-| File | Description |
-| --- | --- |
-| `2040.zip` | Archived research submission package |
+The original submission archive is available as [`2040.zip`](./2040.zip). Its contents were inspected and include:
 
-The ZIP archive is retained in its original form. Refer to the archive for the materials included with the submission.
+| Path inside archive | Description |
+| --- | --- |
+| `main.tex` | LaTeX source file |
+| `README.txt` | Notes supplied with the archive |
+| `figures/calibration_curve.png` | Calibration curve figure |
+| `figures/confusion_matrix.png` | Confusion matrix figure |
+| `figures/learning_curve.png` | Learning curve figure |
+| `figures/learning_curve_cv.png` | Cross-validation learning curve figure |
+| `figures/model_accuracy_comparison.png` | Model accuracy comparison figure |
+| `figures/precision_recall_curve.png` | Precision-recall curve figure |
+| `figures/roc_curve.png` | ROC curve figure |
+| `figures/shap_summary.png` | SHAP summary figure |
+
+The archive is kept intact so the submitted package remains available in its original form.
 
 ## Research context
 
-The paper's stated focus is the use of **XGBoost**, **interaction features**, and **explainable evaluation** for a diabetes-prediction task. This repository documents the conference research work; it is not intended to provide medical advice or a clinical diagnostic tool.
+The paper's stated focus is the use of **XGBoost**, **interaction features**, and **explainable evaluation** for a diabetes-prediction task. The figures listed above are included in the archived submission materials.
+
+This repository documents academic research and is not a medical diagnostic tool or a substitute for professional medical advice.
 
 ## Author
 
